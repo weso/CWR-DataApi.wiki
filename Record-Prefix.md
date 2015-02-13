@@ -1,5 +1,7 @@
 All the records contain an initial field serving the uniquely identify them, and to note the type of record it is.
 
+# Structure of the prefix
+
 This field is the record prefix, which contains just three values:
 
 |Field|Type|Description|
@@ -16,7 +18,7 @@ Detail Records use the Transaction Sequence Number of the Transaction they are p
 
 > Ambiguity: the specification file is not very clear about the Detail Records numbering. I suppose the first Detail Record on a Transaction should have RSN 1 (RSN of the Transaction, which is 0, plus 1).
 
-### Example
+## Example for sequence numbering
 
 This would be an example of sequence numbering:
 
