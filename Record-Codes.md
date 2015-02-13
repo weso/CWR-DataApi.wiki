@@ -23,3 +23,34 @@ Not that the Transaction type is actually the type of the header Record on the T
 |NWR|New Works Registration|
 |ISW|Notification of ISWC assigned to a Work|
 |REV|Revised Registration|
+
+# Detail Records
+
+|Record Type|Record name|
+|---|---|---|---|
+|ALT|Alternate Title|
+|COM|Composite Component|
+|EWT|Entire Work Title for Excerpts|
+|IPA|Interested Party of Agreement|
+|IND|Instrumentation Detail|
+|INS|Instrumentation Summary|
+|MSG|Message|
+|NAT|Non-Roman Alphabet Title|
+|NCT|Non-Roman Alphabet Title for Components|
+|NET|Non-Roman Alphabet Entire Work Title for Excerpts|
+|NOW|Non-Roman Alphabet Other Writer Name|
+|NPN|Non-Roman Alphabet Publisher Name|
+|NVT|Non-Roman Alphabet Original Title for Versions|
+|NWN|Non-Roman Alphabet Writer Name|
+|OPU|Other Publisher|
+|ORN|Work Origin|
+|OWR|Other Writer|
+|PER|Performing Artist Name in Non-Roman Alphabet|
+|PWR|Publisher for Writer|
+|REC|Recording Detail|
+|SPT|Publisher Territory of Control|
+|SPU|Publisher Controlled by Submitter|
+|SWR|Writer Controlled by Submitter|
+|SWT|Writer Territory of Control|
+|TER|Territory in Agreement|
+|VER|Original Work Title for Versions|
