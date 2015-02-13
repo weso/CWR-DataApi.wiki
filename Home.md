@@ -2,7 +2,7 @@ This is the wiki for WESO's CWR standard data API.
 
 ### General information
 
-[What is the CWR standard?](cwr_standard)
+[What is the CWR standard?](CWR Standard)
 
 ### CWR standard
 
