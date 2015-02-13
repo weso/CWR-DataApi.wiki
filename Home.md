@@ -4,7 +4,11 @@ This is the wiki for WESO's CWR standard data API.
 
 [What is the CWR standard?](cwr_standard)
 
+### CWR standard
+
 [Structure of a CWR file](CWR File Structure)
+
+[Transaction records](Transaction Record)
 
 ### Concrete cases
 
