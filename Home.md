@@ -16,6 +16,8 @@ This is the wiki for WESO's CWR standard data API.
 
 [The Record prefix](Record Prefix)
 
+[Record codes](Record Codes)
+
 ### The API
 
 [Model classes](cwr_model)
