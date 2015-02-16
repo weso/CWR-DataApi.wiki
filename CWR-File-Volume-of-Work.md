@@ -1,4 +1,4 @@
-# How many files can be sent and received, and how often?
+## How many files may be sent and received, and how often?
 
 As far as we know, the yearly volume is commonly quite low.
 
@@ -8,7 +8,7 @@ CWR files are commonly sent by publishers each trimester, but can amount to up t
 
 Societies on the other hand may not send a single CWR file in a year, but may reply to any and all received files with an [acknowledgement file](Acknowledgment File).
 
-# How many transactions may contain a file?
+## How many transactions may contain a file?
 
 A single group may contain up to ten million transactions, and there can be a hundred thousand groups. But again, this limit seems hard to reach.
 
