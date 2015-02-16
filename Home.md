@@ -12,9 +12,9 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 
 [Structure of a CWR file](CWR File Structure)
 
-[Transaction records](Transaction Record)
-
 [Acknowledgment file](Acknowledgment File)
+
+[Transaction records](Transaction Record)
 
 ### Records
 
