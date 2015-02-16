@@ -8,7 +8,7 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 
 [What is the CWR standard?](CWR Standard)
 
-[Volume of works for CWR files](CWR File Volume of Work)
+[Volume of work for CWR files](CWR File Volume of Work)
 
 ### CWR standard
 
