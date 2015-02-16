@@ -27,7 +27,3 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 ### Concrete cases
 
 [CWR field formats](CWR Field Formats)
-
-### The API
-
-[Model classes](cwr_model)
