@@ -15,6 +15,8 @@ This list is offered just to make it easier identifying each of them
 
 Note that the Transaction type is actually the type of the header Record on the Transaction.
 
+So for example an Acknowledgment Transaction starts with an Acknowledgment Record.
+
 |Record Type|Record name|
 |---|---|---|---|
 |ACK|Acknowledgment of Transaction|
