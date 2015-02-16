@@ -1,5 +1,7 @@
 This is the wiki for WESO's CWR standard data API.
 
+This API has been developed based on CWR specification version 2.1 revision 3, from December 10th 2004.
+
 ### General information
 
 [What is the CWR standard?](CWR Standard)
