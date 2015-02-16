@@ -16,13 +16,15 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 
 [Acknowledgment file](Acknowledgment File)
 
-### Concrete cases
-
-[CWR field formats](CWR Field Formats)
+### Records
 
 [The Record prefix](Record Prefix)
 
 [Record codes](Record Codes)
+
+### Concrete cases
+
+[CWR field formats](CWR Field Formats)
 
 ### The API
 
