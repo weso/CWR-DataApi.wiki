@@ -13,7 +13,7 @@ This list is offered just to make it easier identifying each of them
 
 # Transaction Records
 
-Not that the Transaction type is actually the type of the header Record on the Transaction.
+Note that the Transaction type is actually the type of the header Record on the Transaction.
 
 |Record Type|Record name|
 |---|---|---|---|
