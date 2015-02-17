@@ -1,5 +1,7 @@
 The valid Record types are always indicated in the latest CWR standard specification, and indicated on CISAC's Record Type table.
 
+These are used on a [Record prefix](Record Prefix) to identify it's type.
+
 This list is offered just to make it easier identifying each of them
 
 # Transmission Records
