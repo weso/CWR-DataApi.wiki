@@ -14,8 +14,7 @@ The filename follows the pattern CWyynnnnsss_rrr.Vxx where each section means th
 * rrr: Receiver. 2 or 3 digits.
 * xx: Version of the CWR standard (version x.x).
 
-> This pattern is from the revised version by the CWR Management Committee. 
-> On the original CWR v2.1 specification the sequence number consists of only two digits.
+> On the original CWR v2.1 specification the sequence number consists of only two digits. Was changed to four on revision 5.
 
 # File structure
 
