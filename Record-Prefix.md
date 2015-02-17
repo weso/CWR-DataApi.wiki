@@ -42,7 +42,9 @@ This would be an example of sequence numbering:
 
 ## Validation
 
-|Field|Validation|
+The header type should conform to the following constraints:
+
+|Field|Constraint|
 |---|---|---|
 |Record Type|Should be one from the [Record Type](Record Type Codes) table|
 |Transaction Sequence #|Integer occupying 8 characters|
