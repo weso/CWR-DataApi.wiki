@@ -31,6 +31,7 @@ So for example an Acknowledgment Transaction starts with an Acknowledgment Recor
 |Record Type|Record name|
 |---|---|---|---|
 |ALT|Alternate Title|
+|ARI|Additional Related Information|
 |COM|Composite Component|
 |EWT|Entire Work Title for Excerpts|
 |IPA|Interested Party of Agreement|
