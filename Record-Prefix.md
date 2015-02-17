@@ -39,3 +39,11 @@ This would be an example of sequence numbering:
 |Second detail in transaction|2|2|
 |Third detail in transaction|2|3|
 |Fourth detail in transaction|2|4|
+
+## Validation
+
+|Field|Validation|
+|---|---|---|
+|Record Type|Should be one from the [Record Type](Record Type Codes) table|
+|Transaction Sequence #|Integer occupying 8 characters|
+|Record Sequence #|Integer occupying 8 characters|
