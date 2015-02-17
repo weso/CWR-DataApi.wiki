@@ -22,7 +22,7 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 
 [The Record prefix](Record Prefix)
 
-[Record codes](Record Codes)
+[Record type codes](Record Type Codes)
 
 ### Other topics
 
