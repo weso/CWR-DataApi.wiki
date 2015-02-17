@@ -6,7 +6,7 @@ This field is the record prefix, which contains just three values:
 
 |Field|Type|Description|
 |---|---|---|
-|Record Type|Table Lookup|One from the Record Type table|
+|Record Type|Table Lookup|One from the [Record Type](Record Type Codes) table|
 |Transaction Sequence #|Numeric|Unique ID for each Transaction in a Group|
 |Record Sequence #|Numeric|Unique ID for each Detail Record in a transaction|
 
