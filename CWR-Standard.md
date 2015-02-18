@@ -7,8 +7,8 @@ As any format, the main advantage of CWR is having a common way of sharing infor
 # Documentation
 
 Official documentation for this standard is divided into the following files:
-* CWR v2.1 Functional Specifications (CRF027)
-* CWR v2.1 User Manual (CRF0028)
+* Functional specifications: Common Works Registration version 2.1. - Rev.7 (CWR11-1991R1)
+* CWR v2.1 User Manual (CWR11-1494)
 * CWR Validation and Lookup Tables (CRF020)
 * CWR Sender ID and Codes (CWR06-1972)
 * CWR Error Messages (CWR08-2493)
