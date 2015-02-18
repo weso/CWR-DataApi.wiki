@@ -40,35 +40,33 @@ This would be an example of sequence numbering:
 |Third detail in transaction|2|3|
 |Fourth detail in transaction|2|4|
 
-## Validation
+# Validation
 
 The header type should conform to the following constraints.
 
-### Format constraints
+## Format constraints
 |Field|Constraint|
 |---|---|---|
 |Record Type|Should be one from the [Record Type](Record Type Codes) or Transaction Type tables|
 |Transaction Sequence #|Integer occupying 8 characters|
 |Record Sequence #|Integer occupying 8 characters|
 
-### Positional constraints
+## Positional constraints
 |Field|Constraint|
 |---|---|---|
 |Transaction Sequence #|See below|
 |Record Sequence #|See below|
 
-The sequence numbering can be a bit unclear at first, but it follows the following pattern.
-
-Transaction sequence numbering:
+### Transaction sequence numbering
 * For the first Transaction header of a group it should be 0
 * For Transaction headers not being the first in the group, this is equal to the previous transaction number plus one
 * For detail records the code is the same as the last transaction header
 
-Record sequence numbering:
+### Record sequence numbering
 * For Transaction headers it should be 0
 * For details records this is equal to the previous record number plus one
 
-### Not recoverable failures
+## Not recoverable failures
 
 The entire file will be rejected if any of the following constraints failures happens:
 * The Transaction Sequence Numbers are not sequential
