@@ -70,4 +70,4 @@ The header type should conform to the following constraints.
 
 The entire file will be rejected if any of the following constraints failures happens:
 * The Transaction Sequence Numbers are not sequential
-* If any detail record belonging to a Transaction does not carry the same Transaction Sequence Number as the Transaction header
+* Any detail record belonging to a Transaction does not carry the same Transaction Sequence Number as the Transaction header
