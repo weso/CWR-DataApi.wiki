@@ -4,7 +4,7 @@ These are used on a [Record prefix](Record Prefix) to identify it's type.
 
 This list is offered just to make it easier identifying each of them
 
-# Transmission Records
+# Control Records
 
 |Record Type|Record name|
 |---|---|---|---|
