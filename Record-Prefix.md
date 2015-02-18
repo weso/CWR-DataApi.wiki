@@ -44,8 +44,15 @@ This would be an example of sequence numbering:
 
 The header type should conform to the following constraints:
 
+### Format constraints
 |Field|Constraint|
 |---|---|---|
 |Record Type|Should be one from the [Record Type](Record Type Codes) table|
 |Transaction Sequence #|Integer occupying 8 characters|
 |Record Sequence #|Integer occupying 8 characters|
+
+### Positional constraints
+|Field|Constraint|
+|---|---|---|
+|Transaction Sequence #|First transaction of a group should be 0. For transactions the next ones are the previous number plus one. For detail records the code is the same as the last transaction header|
+|Record Sequence #|Transaction headers should be 0. Details records have the previous number plus one|
