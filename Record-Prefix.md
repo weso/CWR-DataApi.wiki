@@ -6,13 +6,13 @@ This field is the record prefix, which contains just three values:
 
 |Field|Type|Description|
 |---|---|---|
-|Record Type|Table Lookup|One from the [Record Type](Record Type Codes) table|
+|Record Type|Table Lookup|One from the [Record Type](Record Type Codes) or Transaction Type tables|
 |Transaction Sequence #|Numeric|Unique ID for each Transaction in a Group|
 |Record Sequence #|Numeric|Unique ID for each Detail Record in a transaction|
 
 Transactions and Detail Records share both sequence numbers, but use them in a different way.
 
-Transactions have the Record Sequence Number set to 0 always. They Transaction Sequence Number is 0 for the first Transaction on a Group, and a consecutive value for the following Transactions on the same Group.
+Transactions have the Record Sequence Number set to 0 always. Their Transaction Sequence Number is 0 for the first Transaction on a Group, and a consecutive value for the following Transactions on the same Group.
 
 Detail Records use the Transaction Sequence Number of the Transaction they are part of, while the Record Sequence Number is that of the previous Record plus one.
 
@@ -42,17 +42,34 @@ This would be an example of sequence numbering:
 
 ## Validation
 
-The header type should conform to the following constraints:
+The header type should conform to the following constraints.
 
 ### Format constraints
 |Field|Constraint|
 |---|---|---|
-|Record Type|Should be one from the [Record Type](Record Type Codes) table|
+|Record Type|Should be one from the [Record Type](Record Type Codes) or Transaction Type tables|
 |Transaction Sequence #|Integer occupying 8 characters|
 |Record Sequence #|Integer occupying 8 characters|
 
 ### Positional constraints
 |Field|Constraint|
 |---|---|---|
-|Transaction Sequence #|First transaction of a group should be 0. For transactions the next ones are the previous number plus one. For detail records the code is the same as the last transaction header|
-|Record Sequence #|Transaction headers should be 0. Details records have the previous number plus one|
+|Transaction Sequence #|See below|
+|Record Sequence #|See below|
+
+The sequence numbering can be a bit unclear at first, but it follows the following pattern.
+
+Transaction sequence numbering:
+* For the first Transaction header of a group it should be 0
+* For Transaction headers not being the first in the group, this is equal to the previous transaction number plus one
+* For detail records the code is the same as the last transaction header
+
+Record sequence numbering:
+* For Transaction headers it should be 0
+* For details records this is equal to the previous record number plus one
+
+### Not recoverable failures
+
+The entire file will be rejected if any of the following constraints failures happens:
+* The Transaction Sequence Numbers are not sequential
+* If any detail record belonging to a Transaction does not carry the same Transaction Sequence Number as the Transaction header
