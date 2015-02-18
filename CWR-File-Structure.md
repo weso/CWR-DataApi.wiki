@@ -28,10 +28,10 @@ So the structure of file's interior can be defined as:
 [HDR, [GRH, GRT]*, TRL]
 
 Where the tags are the CWR record header tags, meaning:
-* HDR: Transmission header
-* TRL: Transmission trailer
-* GRH: Group header
-* GRT: Group trailer
+* HDR: [Transmission header](Transmission Header)
+* TRL: [Transmission trailer](Transmission Trailer)
+* GRH: [Group header](Group Header)
+* GRT: [Group trailer](Group Trailer)
 
 These four types of record are the Control Records of the file, used not only to separate the sections, but also to verify the data contained in them is correct.
 
