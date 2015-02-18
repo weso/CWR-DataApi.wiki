@@ -8,10 +8,10 @@ This list is offered just to make it easier identifying each of them
 
 |Record Type|Record name|
 |---|---|---|---|
-|GRH|Group header|
-|GRT|Group trailer|
-|HDR|Transmission header|
-|TRL|Transmission trailer|
+|GRH|[Group Header](Group Header)|
+|GRT|[Group Trailer](Group Trailer)|
+|HDR|[Transmission Header](Transmission Header)|
+|TRL|[Transmission Trailer](Transmission Trailer)|
 
 # Transaction Records
 
