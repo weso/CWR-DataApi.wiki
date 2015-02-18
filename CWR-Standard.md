@@ -6,10 +6,12 @@ As any format, the main advantage of CWR is having a common way of sharing infor
 
 # Documentation
 
-Official documentation for this standard is divided into four files:
+Official documentation for this standard is divided into the following files:
 * CWR v2.1 Revision 3 Functional Specifications (CRF027-3)
 * CWR v2.1 User Manual (CRF0028)
 * CWR Validation and Lookup Tables (CRF020)
+* CWR Sender ID and Codes (CWR06-1972)
+* CWR Error Messages (CWR08-2493)
 * EDI Standards (IM0047)
 
 All of them can be found on the [CISAC website](www.cisac.org).
