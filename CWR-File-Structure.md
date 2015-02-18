@@ -41,37 +41,6 @@ This is done comparing the information these records contain with the informatio
 
 There is only single Transmission in the file, and it contains all the records.
 
-### Transmission Header (HDR)
-
-The Transmission header indicates the begginning of the CWR data on the file, and contains information about it's creation and sender.
-
-It contains the following fields:
-
-|Field|Type|Required|Description|
-|---|---|---|---|
-|Record Type|Alphanumeric|Yes|It is always 'HDR'|
-|Sender Type|Alphanumeric|Yes|Indicates the role of the sender. Only 'AA', 'PB', 'SO' or 'WR' are accepted.|
-|Sender ID|Numeric|Yes|Code identifying the sender|
-|Sender Name|Alphanumeric|Yes|Name of the sender|
-|EDI Standard Version Number|Alphanumeric|Yes|Version of the header and trailer. '01.10' for CWR 2.1|
-|Creation Date|Date|Yes|The date that this file was created|
-|Creation Time|Time|Yes|The time of day that this file was created|
-|Transmission Date|Time|Yes|The date that this file was transmitted to all receiving entities|
-|Character Set|Time|No|To be used if this file contains data in a character set other than ASCII|
-
-### Transmission Trailer (TRL)
-
-The Group Trailer closes a CWR file, and contains validation information.
-
-This validation data is the number of groups, transactions and records which should have been processed.
-
-|Field|Type|Required|Description|
-|---|---|---|---|
-|Record Type|Alphanumeric|Yes|It is always 'TRL'|
-|Group Count|Numeric|Yes|Number of transactions in the Transmission|
-|Transaction Count|Numeric|Yes|Number of transactions in the Transmission|
-|Record Count|Numeric|Yes|Number of records in the Transmission|
-
 ## Groups
 
 Groups contain batchs of transactions.
@@ -80,32 +49,3 @@ While there are several groups on the file, there can be only one for each type 
 which type of transaction they are storing.
 
 They are numbered consecutively, starting on 1. No two Groups may have the same number, and there can't be any gaps between their numbers.
-
-### Group header (GRH)
-
-The Group header indicates the begginning of a batch CWR transactions on the file.
-
-It contains the following fields:
-
-|Field|Type|Required|Description|
-|---|---|---|---|
-|Record Type|Alphanumeric|Yes|It is always 'GRH'|
-|Transaction Type|Table Lookup (Transaction Type table)|Yes|All the transactions in the group are of this type|
-|Group ID|Numeric|Yes|Sequential ID starting on 1|
-|Version Number |Alphanumeric|Yes|CWR version of the transaction. By default it is '02.10' for CWR 2.1|
-|Batch request|Numeric|No|ID used by the submitter to internally identify this batch|
-
-### Group Trailer (GRT)
-
-The Group Trailer closes a batch of transactions, and contains validation information.
-
-This validation data is the number of transactions and records which should have been processed.
-
-It contains the following fields:
-
-|Field|Type|Required|Description|
-|---|---|---|---|
-|Record Type|Alphanumeric|Yes|It is always 'GRT'|
-|Group ID|Numeric|Yes|The same as the header|
-|Transaction Count|Numeric|Yes|Number of transactions in the group|
-|Record Count|Numeric|Yes|Number of records in the group|
