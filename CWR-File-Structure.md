@@ -49,3 +49,12 @@ While there are several groups on the file, there can be only one for each type 
 which type of transaction they are storing.
 
 They are numbered consecutively, starting on 1. No two Groups may have the same number, and there can't be any gaps between their numbers.
+
+# Validation
+
+## Not recoverable failures
+
+The entire file will be rejected if any of the following constraints failures happens:
+* The file can not be read
+* It does not conform the expected pattern (starting with HDR, ending with TRL and such)
+
