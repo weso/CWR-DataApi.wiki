@@ -14,4 +14,7 @@ Official documentation for this standard is divided into the following files:
 * CWR Error Messages (CWR08-2493)
 * EDI Standards (IM0047)
 
+Other useful documents are:
+* Standards and Rules Working Group CIS Character Set (SR06-1311)
+
 All of them can be found on the [CISAC website](www.cisac.org).
