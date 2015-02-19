@@ -21,7 +21,7 @@ The format is one a specific list.
 |Time|T|Six numeric characters, following the pattern HHMMSS. It is on military format (24 hours, and not two groups of 12).|
 |List/Table Lookup|L|Only accepts values coming from a specific list or table. The table is indicated in the field description.|
 
-### Constraints
+### Additional Constraints
 
 Date and Time formats have additional constraints due to the patterns they follow.
 
