@@ -1,18 +1,15 @@
-CWR records contain data in fields. While in the file it may not be clear for a human where each field starts and ends, they follow a defined pattern to be readable by machines.
+CWR records are divided into fields, each following a clear pattern, which consists on defining the following properties:
 
-This pattern is made of the following properties:
 * Field name
 * Start index
 * Size
 * Format
 
-The first three are clear. They indicate the field's name (not included in the file), the position of the record's line where it starts, and how many characters it uses.
+The field name is used only to help humans identifying the field, while the start index and size serve to acquire the data from the record line.
 
-But the last one is less obvious, and much more important in the model.
+The format is one a specific list.
 
-The CWR format defines a series of format indicating both the pattern a field must follow and how it should be parsed.
-
-These are:
+## Formats
 
 |Format|Code|Notes|
 |---|---|---|
@@ -23,3 +20,17 @@ These are:
 |Numeric|N|Usually an integer, sometimes a float value. In that case the field documentation indicates how many characters are for the decimal value.|
 |Time|T|Six numeric characters, following the pattern HHMMSS. It is on military format (24 hours, and not two groups of 12).|
 |List/Table Lookup|L|Only accepts values coming from a specific list or table. The table is indicated in the field description.|
+
+### Constraints
+
+Date and Time formats have additional constraints due to the patterns they follow.
+
+Date follows the pattern YYYYMMDD, which has the following constraints:
+* YYYY: can be any number
+* MM: ranges from 01 to 12
+* DD: ranges from 01 to 31
+
+Time follows the pattern HHMMSS, which has the following constraints:
+* HH: ranges from 00 to 23
+* MM: ranges from 00 to 59
+* SS: ranges from 00 to 59
