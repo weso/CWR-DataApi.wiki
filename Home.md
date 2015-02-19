@@ -27,3 +27,5 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 ### Other topics
 
 [CWR field formats](CWR Field Formats)
+
+[Glossary](Glossary)
