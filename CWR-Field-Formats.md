@@ -21,6 +21,20 @@ The format is one a specific list.
 |Time|T|Six numeric characters, following the pattern HHMMSS. It is on military format (24 hours, and not two groups of 12).|
 |List/Table Lookup|L|Only accepts values coming from a specific list or table. The table is indicated in the field description.|
 
+### Empty fields
+
+Fields may be optional, or there may not be any data to put in them. In those cases, the empty columns must be filled as follows.
+
+|Format|Code|When empty|
+|---|---|---|
+|Alphanumeric|A|Columns should be filled with the empty character.|
+|Boolean|B|?|
+|Flag|F|Should be set as 'unknown' ('U').|
+|Date|D|Columns should be set as 0.|
+|Numeric|N|Columns should be set as 0.|
+|Time|T|Columns should be set as 0.|
+|List/Table Lookup|L|Columns should be filled with the empty character.|
+
 ### Additional Constraints
 
 Date and Time formats have additional constraints due to the patterns they follow.
