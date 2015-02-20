@@ -26,8 +26,8 @@ It contains the following fields:
 |2|Sender Type|One of PB (publisher), SO (society), WR (writer), or AA (administrative agency)|ER|
 |3, 4, 7, 12, 13|Sender ID|See below|ER|
 |5, 6, 8|Sender Name|See below|ER|
-|9|EDI Standard Version Number|Equal to "01.10"|
-|14|Character Set|One of Traditional [Big5] or Simplified [GB] or a value from the Unicode table, UTF-8|
+|9|EDI Standard Version Number|Equal to "01.10"|ER|
+|14|Character Set|One of Traditional [Big5] or Simplified [GB] or a value from the Unicode table, UTF-8|ER|
 
 ## Sender Type constraints
 
