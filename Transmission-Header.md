@@ -18,54 +18,53 @@ It contains the following fields:
 
 # Validation
 
-The Transaction Header should conform to the following constraints.
+## Field level validation
 
-|Field|Constraint|
-|---|---|
-|Record Type|Should be HDR|
-|Sender Type|One of PB (publisher), SO (society), WR (writer), or AA (administrative agency).|
-|EDI Standard Version Number|Equal to "01.10"|
-|Character Set|One of Traditional [Big5] or Simplified [GB] or a value from the Unicode table, UTF-8|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|1|Record Type|Should be HDR|ER|
+|2|Sender Type|One of PB (publisher), SO (society), WR (writer), or AA (administrative agency)|ER|
+|3, 4, 7, 12, 13|Sender ID|See below|ER|
+|5, 6, 8|Sender Name|See below|ER|
+|9|EDI Standard Version Number|Equal to "01.10"|
+|14|Character Set|One of Traditional [Big5] or Simplified [GB] or a value from the Unicode table, UTF-8|
 
 ## Sender Type constraints
 
-Some additional constraints depend on the sender type.
+Some constraints depend on the sender type.
 
 ### Administrative Agency (AA)
 
-|Field|Constraint|
-|---|---|
-|Sender ID|Must match one in the CWR Sender ID and Codes Table, and must contain the IPI# of the Publisher that the Administrative Agency is acting on behalf of.|
-|Sender Name|Must match one in the Publisher Code Table|
+|ID|Field|Constraint|
+|---|---|---|---|
+|3|Sender ID|Must match one in the CWR Sender ID and Codes Table|ER|
+|7|Sender ID|Must contain the IPI# of the Publisher that the Administrative Agency is acting on behalf of.|ER|
+|8|Sender Name|Must match one in the Publisher Code Table|ER|
 
 > Agencies names should be on the Publisher's table, but Publisher names should be on the Sender's table? Doesn't seem to be a typo.
 
 ### Publisher (PB)
 
-|Field|Constraint|
-|---|---|
-|Sender ID|Must match one in the CWR Sender ID and Codes Table, and it must be for an approved CWR participant.|
-|Sender Name|Must match one in the CWR Sender ID and Codes Table|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|3|Sender ID|Must match one in the CWR Sender ID and Codes Table|ER|
+|12|Sender ID|Must be for an approved CWR participant.|ER|
+|5|Sender Name|Must match one in the CWR Sender ID and Codes Table|ER|
 
 > If the Sender ID is in the table, doesn't that mean it is an approved participant? Or does it mean approved by the recipient?
 
 ### Society (SO)
 
-|Field|Constraint|
-|---|---|
-|Sender ID|Must match one in the CWR Society Code Table|
-|Sender Name|Must match one in the CWR Society Code Table|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|4|Sender ID|Must match one in the Society Code Table|ER|
+|6|Sender Name|Must match one in the Society Code Table|ER|
 
 ### Writer (WR)
 
-|Field|Constraint|
-|---|---|
-|Sender ID|Must match one in the CWR Sender ID and Codes Table and must be a valid IPI # for a writer.|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|3|Sender ID|Must match one in the CWR Sender ID and Codes Table|ER|
+|13|Sender ID|Must be a valid IPI # for a writer.|ER|
 
 > Again, if it is in the table, doesn't this mean his IPI is valid?
-
-## Transactional constraints
-
-* Only a single Transaction Header may exist.
-* It must be the first record on the file
-* It must be followed by a Group Header
