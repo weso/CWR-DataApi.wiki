@@ -35,8 +35,8 @@ Some constraints depend on the sender type.
 
 ### Administrative Agency (AA)
 
-|ID|Field|Constraint|
-|---|---|---|---|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|---|
 |3|Sender ID|Must match one in the CWR Sender ID and Codes Table|ER|
 |7|Sender ID|Must contain the IPI# of the Publisher that the Administrative Agency is acting on behalf of.|ER|
 |8|Sender Name|Must match one in the Publisher Code Table|ER|
