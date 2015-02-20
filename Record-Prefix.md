@@ -51,7 +51,7 @@ The header type should conform to the following constraints.
 |Transaction Sequence #|Integer occupying 8 characters|
 |Record Sequence #|Integer occupying 8 characters|
 
-## Positional constraints
+## Transactional constraints
 |Field|Constraint|
 |---|---|---|
 |Transaction Sequence #|See below|
