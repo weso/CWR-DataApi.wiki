@@ -25,6 +25,44 @@ The Transaction Header should conform to the following constraints.
 |Record Type|Should be HDR|
 |Sender Type|One of PB (publisher), SO (society), WR (writer), or AA (administrative agency).|
 |EDI Standard Version Number|Equal to "01.10"|
+|Character Set|One of Traditional [Big5] or Simplified [GB] or a value from the Unicode table, UTF-8|
+
+## Sender Type constraints
+
+Some additional constraints depend on the sender type.
+
+### Administrative Agency (AA)
+
+|Field|Constraint|
+|---|---|
+|Sender ID|Must match one in the CWR Sender ID and Codes Table, and must contain the IPI# of the Publisher that the Administrative Agency is acting on behalf of.|
+|Sender Name|Must match one in the Publisher Code Table|
+
+> Agencies names should be on the Publisher's table, but Publisher names should be on the Sender's table? Doesn't seem to be a typo.
+
+### Publisher (PB)
+
+|Field|Constraint|
+|---|---|
+|Sender ID|Must match one in the CWR Sender ID and Codes Table, and it must be for an approved CWR participant.|
+|Sender Name|Must match one in the CWR Sender ID and Codes Table|
+
+> If the Sender ID is in the table, doesn't that mean it is an approved participant? Or does it mean approved by the recipient?
+
+### Society (SO)
+
+|Field|Constraint|
+|---|---|
+|Sender ID|Must match one in the CWR Society Code Table|
+|Sender Name|Must match one in the CWR Society Code Table|
+
+### Writer (WR)
+
+|Field|Constraint|
+|---|---|
+|Sender ID|Must match one in the CWR Sender ID and Codes Table and must be a valid IPI # for a writer.|
+
+> Again, if it is in the table, doesn't this mean his IPI is valid?
 
 ## Positional constraints
 
