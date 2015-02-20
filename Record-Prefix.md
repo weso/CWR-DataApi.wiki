@@ -49,10 +49,6 @@ This would be an example of sequence numbering:
 |1|Record Type|Should be one from the [Record Type](Record Type Codes) or Transaction Type tables|ER|
 |-|Transaction Sequence #|Takes 8 characters|-|
 |-|Record Sequence #|Takes 8 characters|-|
-
-## Transactional constraints
-|ID|Field|Constraint|Failure level|
-|---|---|---|---|
 |2,3,4,7,8|Transaction Sequence #|See below|TR/ER|
 |5,6|Record Sequence #|See below|ER|
 
