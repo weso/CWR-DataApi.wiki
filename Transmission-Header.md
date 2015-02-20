@@ -64,7 +64,7 @@ Some additional constraints depend on the sender type.
 
 > Again, if it is in the table, doesn't this mean his IPI is valid?
 
-## Positional constraints
+## Transactional constraints
 
 * Only a single Transaction Header may exist.
 * It must be the first record on the file
