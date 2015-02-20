@@ -29,3 +29,5 @@ This API has been developed based on CWR specification version 2.1 revision 3, f
 [CWR field formats](CWR Field Formats)
 
 [Glossary](Glossary)
+
+[Validation process](Validation Process)
