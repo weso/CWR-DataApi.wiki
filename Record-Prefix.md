@@ -42,32 +42,27 @@ This would be an example of sequence numbering:
 
 # Validation
 
-The header type should conform to the following constraints.
+## Field level validation
 
-## Format constraints
-|Field|Constraint|
-|---|---|---|
-|Record Type|Should be one from the [Record Type](Record Type Codes) or Transaction Type tables|
-|Transaction Sequence #|Integer occupying 8 characters|
-|Record Sequence #|Integer occupying 8 characters|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|1|Record Type|Should be one from the [Record Type](Record Type Codes) or Transaction Type tables|ER|
+|-|Transaction Sequence #|Takes 8 characters|-|
+|-|Record Sequence #|Takes 8 characters|-|
 
 ## Transactional constraints
-|Field|Constraint|
-|---|---|---|
-|Transaction Sequence #|See below|
-|Record Sequence #|See below|
+|ID|Field|Constraint|Failure level|
+|---|---|---|---|
+|2,3,4,7,8|Transaction Sequence #|See below|TR/ER|
+|5,6|Record Sequence #|See below|ER|
 
 ### Transaction sequence numbering
-* For the first Transaction header of a group it should be 0
-* For Transaction headers not being the first in the group, this is equal to the previous transaction number plus one
-* For detail records the code is the same as the last transaction header
+* For the first Transaction header of a group it should be 0 (id 2, fl ER)
+* For Transaction headers not being the first in the group, this is equal to the previous transaction number plus one (id 3, fl TR)
+* For detail records the code is the same as the last transaction header (id 4, fl TR)
+* Transactions sequence numbers should be sequential (id 7, fl ER)
+* Detail records on a Transaction should have this Transaction's sequence number (id 8, fl ER)
 
 ### Record sequence numbering
-* For Transaction headers it should be 0
-* For details records this is equal to the previous record number plus one
-
-## Not recoverable failures
-
-The entire file will be rejected if any of the following constraints failures happens:
-* The Transaction Sequence Numbers are not sequential
-* Any detail record belonging to a Transaction does not carry the same Transaction Sequence Number as the Transaction header
+* For Transaction headers it should be 0 (id 5, fl ER)
+* For details records this is equal to the previous record number plus one (id 6, fl ER)
