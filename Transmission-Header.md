@@ -15,3 +15,19 @@ It contains the following fields:
 |Creation Time|Time|Yes|The time of day that this file was created|
 |Transmission Date|Time|Yes|The date that this file was transmitted to all receiving entities|
 |Character Set|Time|No|To be used if this file contains data in a character set other than ASCII|
+
+# Validation
+
+The Transaction Header should conform to the following constraints.
+
+|Field|Constraint|
+|---|---|
+|Record Type|Should be HDR|
+|Sender Type|One of PB (publisher), SO (society), WR (writer), or AA (administrative agency).|
+|EDI Standard Version Number|Equal to "01.10"|
+
+## Positional constraints
+
+* Only a single Transaction Header may exist.
+* It must be the first record on the file
+* It must be followed by a Group Header
