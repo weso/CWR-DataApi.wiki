@@ -52,9 +52,15 @@ They are numbered consecutively, starting on 1. No two Groups may have the same 
 
 # Validation
 
-## Not recoverable failures
+## File level validation
 
-The entire file will be rejected if any of the following constraints failures happens:
-* The file can not be read
-* It does not conform the expected pattern (starting with HDR, ending with TRL and such)
-
+|ID|Constraint|Failure level|
+|---|---|---|---|
+|1|File should be readable|ER|
+|2|First record should be [HDR](Transmission Header)|ER|
+|3|Second record should be [GRH](Group Header)|ER|
+|4|Groups open with GRH and close with [GRT](Group Trailer)|ER|
+|5|Last record is [TRL](Transmission Trailer)|ER|
+|6|GRH should be followed by a Transaction header|ER|
+|7|GRT should be followed by a GRH or TRL|ER|
+|7|Only a single HDR and a single TRL exist|ER|
