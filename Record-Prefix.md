@@ -1,5 +1,9 @@
 All the records contain an initial field serving the uniquely identify them, and to note the type of record it is.
 
+# Prefix according to the record
+
+It should be noted that the prefix structure on this page applies only to Transaction and Detail records. Control records lack the Transaction Sequence Number and the Record Sequence Number.
+
 # Structure of the prefix
 
 This field is the record prefix, which contains just three values:
