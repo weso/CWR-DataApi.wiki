@@ -1,0 +1,14 @@
+There are two fields which appear commonly in records refering to interested parties: IPI Name Number and IPI Base Number. These are references to ISAC's Interested Parties Information system, used by CISAC identify Interested Parties on collective rights management data, and are stored on their databases.
+
+As previously indicated, IPI numbers are divided into two types:
+* IPI Name Number
+* IPI Base Number
+
+The first, the IPI Name Number, follows the pattern H-NNNNNNNNN-C, where each digit means:
+* H: header, which is a single letter
+* N: identification number. Nine numeric digits.
+* C: check digit. A single number.
+
+The second, the IPI Base Number, is just composed of eleven numbers.
+
+These codes are used along ISWC (International Standard Musical Work Code) codes.
