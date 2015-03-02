@@ -6,11 +6,13 @@ As previously indicated, IPI numbers are divided into two types:
 * IPI Name Number
 * IPI Base Number
 
-The first, the IPI Name Number, follows the pattern H-NNNNNNNNN-C, where each digit means:
+## IPI Name Number
+The IPI Name Number, follows the pattern H-NNNNNNNNN-C, where each digit means:
 * H: header, which is a single letter
 * N: identification number. Nine numeric digits.
 * C: check digit. A single number.
 
-The second, the IPI Base Number, is just composed of eleven numbers.
+## IPI Base Number
+The IPI Base Number, is just composed of eleven numbers.
 
 These codes are used along ISWC (International Standard Musical Work Code) codes.
