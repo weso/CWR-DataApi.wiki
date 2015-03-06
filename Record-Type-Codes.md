@@ -45,12 +45,13 @@ So for example an Acknowledgment Transaction starts with an Acknowledgment Recor
 |NET|Non-Roman Alphabet Entire Work Title for Excerpts|
 |NOW|Non-Roman Alphabet Other Writer Name|
 |NPN|Non-Roman Alphabet Publisher Name|
+|NPR|Performing Artist in Non-Roman alphabet|
 |NVT|Non-Roman Alphabet Original Title for Versions|
 |NWN|Non-Roman Alphabet Writer Name|
 |OPU|Other Publisher|
 |ORN|Work Origin|
 |OWR|Other Writer|
-|PER|Performing Artist Name in Non-Roman Alphabet|
+|PER|Performing Artist|
 |PWR|Publisher for Writer|
 |REC|Recording Detail|
 |SPT|Publisher Territory of Control|
